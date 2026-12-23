@@ -1,0 +1,9 @@
+build/
+build-*/
+.DS_Store
+*.user
+.vs/
+.cache/
+compile_commands.json
+renders/
+.claude/

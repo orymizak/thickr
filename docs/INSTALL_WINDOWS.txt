@@ -1,0 +1,21 @@
+THICKR - Unison Engine (VST3, Windows x64)
+==========================================
+
+INSTALACION
+1. Copia la carpeta "Thickr.vst3" completa a:
+       C:\Program Files\Common Files\VST3\
+2. Abre FL Studio -> Options -> Manage plugins -> "Find installed plugins".
+3. Busca "Thickr" (fabricante: Thickr Audio) y marcalo como favorito.
+4. Cargalo como efecto en cualquier slot del Mixer (no es un instrumento).
+
+USO RAPIDO
+- VOICES: numero de copias (1-16). DETUNE: desafinado maximo en cents.
+- BLEND: voz central vs voces laterales. DRY/WET: mezcla con la senal original.
+- BASS MONO: deja los graves sin unison y en mono (evita cancelaciones).
+- MONO CHECK: escucha la suma mono; mira el medidor CORRELATION (verde = seguro).
+- VOICE FILTER: filtra SOLO las voces anadidas (p. ej. High Pass para no ensuciar graves).
+- VOICE LEVELS: dibuja el volumen de cada voz con el raton.
+- MOD MATRIX: LFO 1/2 y Envelope -> cualquier destino.
+- Presets de usuario: boton SAVE (Documentos\Thickr\Presets).
+
+No necesita instalar Visual C++ Redistributable (runtime estatico).
